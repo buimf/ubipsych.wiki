@@ -1,0 +1,4 @@
+#Welkom bij UbiPsych wiki!
+Uiteindelijk maak je een individueel- en een groepsverslag ter beoordeling. Dit doe je in de wiki van je eigen project. Daarnaast maak je per [taak](../milestones) de gevraagd bewijsmaterialen aan. Op de [home] pagina houd je een overzicht bij van wiens en welke documenten waar staan.
+
+Je gebruikt voor de opmaak de notatietaal "Markdown". In de wiki heb je het gemak van wat knoppenbalken. Maar al gauw genoeg zul je zien dat je sneller dezelfde opmaak kunt maken met alleen het toetsenbord. Er kan nog meer dan wat de knoppenbalken ontsluiten; kijk in de [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
