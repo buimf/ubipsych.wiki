@@ -2,3 +2,7 @@
 Uiteindelijk maak je een individueel- en een groepsverslag ter beoordeling. Dit doe je in de wiki van je eigen project. Daarnaast maak je per [taak](../milestones) de gevraagd bewijsmaterialen aan. Op de [home] pagina houd je een overzicht bij van wiens en welke documenten waar staan.
 
 Je gebruikt voor de opmaak de notatietaal "Markdown". In de wiki heb je het gemak van wat knoppenbalken. Maar al gauw genoeg zul je zien dat je sneller dezelfde opmaak kunt maken met alleen het toetsenbord. Er kan nog meer dan wat de knoppenbalken ontsluiten; kijk in de [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+##TIP van de DAG
+Gebruik de [issue mover](https://github-issue-mover.appspot.com) om een issue te kopiëren naar je eigen project *met behoud van opmaak en labels**
+Voer in de ene kant de hele url naar de issue in en aan de andere kant de url naar jouw project en: druk op de knop. Je krijgt mogelijk wel een foutmelding dat de issue niet gesloten kan worden en dat "ez" (economische zaken?) niet aangeroepen kon worden, maar dat geeft niet: het werkte namelijk!
