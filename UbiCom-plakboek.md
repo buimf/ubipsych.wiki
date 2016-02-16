@@ -1,0 +1,1 @@
+ * [Overzicht van alternatieven voor Arduino](http://postscapes.com/internet-of-things-hardware) 
