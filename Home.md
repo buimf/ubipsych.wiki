@@ -4,7 +4,7 @@ Uiteindelijk maak je een individueel- en een groepsverslag ter beoordeling. Dit 
 Je gebruikt voor de opmaak de notatietaal "Markdown". In de wiki heb je het gemak van wat knoppenbalken. Maar al gauw genoeg zul je zien dat je sneller dezelfde opmaak kunt maken met alleen het toetsenbord. Er kan nog meer dan wat de knoppenbalken ontsluiten; kijk in de [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 ## TIP van de DAG
-Hoe zit de beoordeling eigenlijk in elkaar? Zie [de pagina over de beoordelingsprocedure UbiPsych](https://github.com/buimf/ubipsych/wiki/Beoordelingsprocedure-UbiCom)
+Hoe zit de beoordeling eigenlijk in elkaar? Zie [de pagina over de beoordelingsprocedure UbiPsych](Beoordelingsprocedure-UbiPsych)
 
 ##TIP van VORIGE WEEK
 Gebruik de [issue mover](https://github-issue-mover.appspot.com) om een issue te kopiëren naar je eigen project *met behoud van opmaak en labels**
