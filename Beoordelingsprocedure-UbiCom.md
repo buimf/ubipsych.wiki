@@ -13,14 +13,25 @@ Je hebt een werkend en samenhangend prototype gemaakt. Door programmatuur is je 
 ### Prototypen
 Je hebt een prototype gemaakt waarmee je data kunt verzamelen. Je hebt data verzamelend direct met de doelgroep, maar ook indirect over de doelgroep of andere relevante subjecten.
 
-## Deliverables
+## Design Psych Labjournaal rubric (voor een 8)
+### Inhoud
+There are few spelling and grammatical errors. The journal entries have structure. The posts flow and have linkage/cohesion between the entries. The journal posts contains appropriate links or images. These are referred to within the text.
+### Begrip
+The posts show insight & depth. The content of posts are connected with events, topic or activity. These journal entries may contain some irrelevant material but are for the most part on task. The student's personal opinion is expressed in an appropriate style & these entries show a good depth of understanding.
+### Tijdslijn
+Most events are journaled as they happen. Most comments are replied to in a timely manner. The reply shows understanding
+
+## Design Psych Experiment rubric (voor een 8)
+### The student gathers data through interviews with non technical users and documents the data in field notes.
+The student prepares questions appropriate for the type of interview with a few common interviewing mistakes, conducts the interview eliciting mostly relevant information, and transcribes the interview in field notes making a few interpretation statements.
+### The student designs human-computer interactions that allow users to complete tasks effectively at a cognitive level.
+The student designs computer interactions and interfaces based on design principles that make it possible for users to complete tasks with some direction as demonstrated in a usability test. In addition the student expresses design problems.
+### The student clearly presents the basis of interface design on cognitive user data, design patterns, and/ordesign principles to class peers.
+The student clearly presents interaction design to class peers, relate some design decisions to user data, design principles or patterns, or results of any usability testing.
+### The student chooses appropriate cognitive data gathering techniques, prepares materials, and gathers sufficient user data for the design process. 
+Student uses interviews,observations, focus groups, or surveys appropriate to the design task for collecting data to form a reasonable understanding of the users as demonstrated by the resulting models and analysis.
+### The student models user data and demonstrates the ability to interpret the data for cognitive design.
+Student creates work models, personas, or other user models from collected user data, and applies interpretations of the models to interaction design.
+
+# Deliverables
 UbiCom en Design Psychology docenten gebruiken dezelfde deliverables om tot een individuele beoordeling te komen. We gebruiken je individuele wikipagina én de teamwiki om tot een beoordeling te komen. 
-
-## Leerdoelen
- 1. Je kunt in eigen woorden uitleggen wat Ubiquitous Computing is. (eindkwalificatie: conceptualiseren)
- 1. Je kunt een concept ontwikkelen voor een product met een omgevingsgerelateerde interface. (eindkwalificatie: conceptualiseren)
- 1. Je kunt met behulp van een hardware prototypingplatform een prototype voor een product met een omgevingsgerelateerde interface construeren. (eindkwalificatie: realiseren)
-
-## Toetsmatrijs
- * Conceptualiseren: leerdoel 1 en 2
- * Experimenteren, Prototypen, Analyseren: leerdoel 3
