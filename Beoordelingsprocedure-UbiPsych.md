@@ -35,3 +35,5 @@ Student creates work models, personas, or other user models from collected user 
 
 # Deliverables
 UbiCom en Design Psychology docenten gebruiken dezelfde deliverables om tot een individuele beoordeling te komen. We gebruiken je individuele wikipagina én de teamwiki om tot een beoordeling te komen. 
+
+PS. Meer weten? Zie de modulewijzer voor Design Psychology op [N@tschool](http://natschool.hr.nl) en die voor [UbiPsych](http://prototyping.cmd.hro.nl/modulehandleidingen/ubicom/)
