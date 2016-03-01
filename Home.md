@@ -4,7 +4,7 @@ Uiteindelijk maak je een individueel- en een groepsverslag ter beoordeling. Dit 
 Je gebruikt voor de opmaak de notatietaal "Markdown". In de wiki heb je het gemak van wat knoppenbalken. Maar al gauw genoeg zul je zien dat je sneller dezelfde opmaak kunt maken met alleen het toetsenbord. Er kan nog meer dan wat de knoppenbalken ontsluiten; kijk in de [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 ## Nulmeting
-Mocht je de [nulmeting](https://docs.google.com/forms/d/19_Rsa4b24HeKpWh4dbtWnRg8EkVKxVgd0keawYarxos/viewform) nog niet gedaan hebben, dan kan dat. Na het invullen van de meting kom je op een "bedankt" pagina. Daarop staat een link naar de resultaten.
+Mocht je de [nulmeting](https://docs.google.com/forms/d/19_Rsa4b24HeKpWh4dbtWnRg8EkVKxVgd0keawYarxos/viewform) nog niet gedaan hebben, dan kan dat. Na het invullen van de meting kom je op een "bedankt" pagina. Daarop staat een link naar een samenvatting van de resultaten.
 
 ## TIP van de DAG
 Hoe zit de beoordeling eigenlijk in elkaar? Zie [de pagina over de beoordelingsprocedure UbiPsych](Beoordelingsprocedure-UbiPsych)
