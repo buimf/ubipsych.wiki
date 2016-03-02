@@ -1,7 +1,7 @@
 # Help jezelf aan een goed cijfer 
 Maak het ons makkelijk om jou een goed cijfer te geven. Wij hebben bewijsmateriaal nodig voor het archief. Dat materiaal moet zo overduidelijk aansluiten bij de eisen voor een goed cijfer, dat een buitenstaander het ermee eens zal zijn dat jij een goed cijfer hebt gehad. 
 
-Gebruik onderstaande Rubric om heel duidelijk in jouw wikipagina en je teampagina te laten zien dat jij (individueel) elk punt hebt aangetikt. Bespreek het met je teamleden. Als jullie een criterium dubbelzinnig of onbegrijpelijk vinden, vraag het aan je docent. Echt. Wees niet die student die denkt "als ik het woord niet snap kan het nooit belangrijk zijn".
+**Gebruik onderstaande Rubric om heel duidelijk in jouw wikipagina en je teampagina te laten zien dat jij (individueel) elk punt hebt aangetikt.** Bespreek het met je teamleden. Als jullie een criterium dubbelzinnig of onbegrijpelijk vinden, vraag het aan je docent. Echt. Wees niet die student die denkt "als ik het woord niet snap kan het nooit belangrijk zijn".
 
 ## UbiCom Rubric (voor een 8)
 ### Analyseren
